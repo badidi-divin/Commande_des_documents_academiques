@@ -1,0 +1,51 @@
+[13-Jun-2025 18:08:49 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[13-Jun-2025 18:34:01 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[13-Jun-2025 18:49:41 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[13-Jun-2025 19:11:42 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[14-Jun-2025 11:39:41 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[14-Jun-2025 13:38:32 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[15-Jun-2025 08:34:53 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[20-Jun-2025 19:37:11 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[20-Jun-2025 20:53:00 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[20-Jun-2025 21:32:13 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[20-Jun-2025 21:32:37 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[21-Jun-2025 21:00:36 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[25-Jun-2025 19:05:04 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[27-Jun-2025 16:29:17 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[30-Jun-2025 12:47:48 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[30-Jun-2025 12:50:34 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[03-Jul-2025 11:57:33 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[03-Jul-2025 20:42:25 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[05-Jul-2025 04:41:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'photo' in 'field list' in /home/carardcc/public_html/socrate/model/ajout-personnel.php:88
+Stack trace:
+#0 /home/carardcc/public_html/socrate/model/ajout-personnel.php(88): PDOStatement->execute()
+#1 /home/carardcc/public_html/socrate/view/ajout-Etudiant.php(4): require_once('/home/carardcc/...')
+#2 {main}
+  thrown in /home/carardcc/public_html/socrate/model/ajout-personnel.php on line 88
+[05-Jul-2025 04:48:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'photo' in 'field list' in /home/carardcc/public_html/socrate/model/ajout-personnel.php:88
+Stack trace:
+#0 /home/carardcc/public_html/socrate/model/ajout-personnel.php(88): PDOStatement->execute()
+#1 /home/carardcc/public_html/socrate/view/ajout-Etudiant.php(4): require_once('/home/carardcc/...')
+#2 {main}
+  thrown in /home/carardcc/public_html/socrate/model/ajout-personnel.php on line 88
+[05-Jul-2025 04:56:04 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[05-Jul-2025 05:00:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''10' OFFSET '0'' at line 1 in /home/carardcc/public_html/socrate/view/etudiant.php:19
+Stack trace:
+#0 /home/carardcc/public_html/socrate/view/etudiant.php(19): PDOStatement->execute()
+#1 {main}
+  thrown in /home/carardcc/public_html/socrate/view/etudiant.php on line 19
+[05-Jul-2025 05:04:43 UTC] PHP Warning:  Undefined array key "phot_passeport" in /home/carardcc/public_html/socrate/view/etudiant.php on line 154
+[05-Jul-2025 05:04:43 UTC] PHP Warning:  Undefined array key "phot_passeport" in /home/carardcc/public_html/socrate/view/etudiant.php on line 154
+[05-Jul-2025 05:05:10 UTC] PHP Warning:  Undefined array key "phot_passeport" in /home/carardcc/public_html/socrate/view/etudiant.php on line 154
+[05-Jul-2025 07:31:38 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[05-Jul-2025 07:40:31 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[06-Jul-2025 17:24:05 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[06-Jul-2025 17:33:01 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[06-Jul-2025 17:34:15 UTC] PHP Warning:  Undefined array key "nom" in /home/carardcc/public_html/socrate/view/menu.php on line 57
+[06-Jul-2025 17:35:32 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[06-Jul-2025 18:02:37 UTC] PHP Warning:  Undefined array key "nom" in /home/carardcc/public_html/socrate/view/menu.php on line 57
+[06-Jul-2025 20:49:33 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[06-Jul-2025 20:52:43 UTC] PHP Warning:  Undefined array key "nom" in /home/carardcc/public_html/socrate/view/menu.php on line 57
+[07-Jul-2025 09:11:26 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
+[07-Jul-2025 09:11:46 UTC] PHP Warning:  Undefined array key "nom" in /home/carardcc/public_html/socrate/view/menu.php on line 57
+[07-Jul-2025 12:22:29 UTC] PHP Warning:  Undefined array key "id_user" in /home/carardcc/public_html/socrate/model/authentification.php on line 22
